@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hello, World! モーダル</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="first.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <button id="show-hello" type="button">表示する</button>
+      <dialog id="hello-modal" aria-labelledby="hello-message">
+        <p id="hello-message">Hello, World!</p>
+        <form method="dialog"><button type="submit">閉じる</button></form>
+      </dialog>
+    </main>
+  </body>
+</html>
